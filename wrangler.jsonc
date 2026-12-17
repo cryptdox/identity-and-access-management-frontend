@@ -4,7 +4,7 @@
 // (/articles/<slug>, ?v=…) work on a direct visit or refresh.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "iam-frontend",
+  "name": "identity-and-access-management-frontend",
   "compatibility_date": "2025-11-01",
   "assets": {
     "directory": "./dist",
